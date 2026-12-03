@@ -15,8 +15,8 @@
   "'Refinery Active'": "'रिफ़ाइनरी चालू'",
   "<div>${oreRefining} Ore refining.</div>": "<div>शोधन में अयस्क: ${oreRefining}</div>",
   "'Power Generation'": "'पावर उत्पादन'",
-  "Alpha Matter: ${dataset.fuel}<br>": "अल्फ़ा मैटर: ${dataset.fuel}<br>",
-  "Power Generation: ${this.numberFormatter.format(dataset.energy)}": "पावर उत्पादन: ${this.numberFormatter.format(dataset.energy)}",
+  "Alpha Matter: ${grams}<br>": "अल्फ़ा मैटर: ${grams}<br>",
+  "Power Generation: ${watts}": "पावर उत्पादन: ${watts}",
   "CMD Ship on station.<br>": "कमांड शिप तैनात है।<br>",
   "Planetary Defenses are secured.": "ग्रह सुरक्षित है।",
   "<div>Projected Breach Time:</div>": "<div>सेंध का अनुमानित समय:</div>",
@@ -54,9 +54,9 @@
   "`Blocks incoming damage and counter-attacks on behalf of another Struct.`": "`दूसरे स्ट्रक्ट पर आने वाला नुकसान ख़ुद झेलता है और उसकी ओर से जवाबी हमला करता है।`",
   "`Insufficient Energy. Deactivate Structs to reduce Energy draw.${this.energySupplyDetailHTML()}`": "`ऊर्जा कम है। ऊर्जा की खपत घटाने के लिए कुछ स्ट्रक्ट बंद करें।${this.energySupplyDetailHTML()}`",
   "`Energy Supply normal.${this.energySupplyDetailHTML()}`": "`ऊर्जा सप्लाई सामान्य है।${this.energySupplyDetailHTML()}`",
-  "? `${this.numberFormatter.formatGrouped(headroom)} available.`": "? `${this.numberFormatter.formatGrouped(headroom)} बाकी।`",
-  ": `${this.numberFormatter.formatGrouped(-headroom)} over.`;": ": `क्षमता से ${this.numberFormatter.formatGrouped(-headroom)} ज़्यादा।`;",
-  "return `<br>Using ${this.numberFormatter.formatGrouped(load)} of ${this.numberFormatter.formatGrouped(capacity)} Energy. ${balance}`;": "return `<br>${this.numberFormatter.formatGrouped(capacity)} में से ${this.numberFormatter.formatGrouped(load)} ऊर्जा इस्तेमाल में। ${balance}`;",
+  "? `${watts(headroom)} available.`": "? `${watts(headroom)} बाकी।`",
+  ": `${watts(-headroom)} over.`;": ": `क्षमता से ${watts(-headroom)} ज़्यादा।`;",
+  "return `<br>Using ${watts(load)} of ${watts(capacity)} Energy. ${balance}`;": "return `<br>${watts(capacity)} में से ${watts(load)} ऊर्जा इस्तेमाल में। ${balance}`;",
   "$keep": [
     "DMG",
     "kW"

@@ -2,7 +2,7 @@
 
 The [structs-webapp](https://github.com/playstructs/structs-webapp) game client,
 in Hindi. structs-webapp is a git submodule (`structs-webapp/`, following its
-`main`) and its client is built as it is: its own JavaScript, page, styles and
+`objectives` branch: the Performance Review, the Journal and the ticker) and its client is built as it is: its own JavaScript, page, styles and
 art, with its webpack configuration as the starting point. What this repository
 adds is the Hindi overlay in [`hi/`](hi/README.md), applied while webpack reads
 webapp's sources. Nothing in the submodule is edited, so a newer structs-webapp
@@ -67,6 +67,18 @@ The chain refuses combining marks in names (structsd `ugc.go`), and most Hindi
 vowel signs are combining marks. So the guild is `Galaxy and Sons` on chain, and
 for now in its `guild.json` and on the page too (`name`); in Hindi it is
 गैलेक्सी एंड संस. For the same reason players' names are in practice in A-Z.
+
+
+## The Performance Review and the Journal
+
+The objectives branch looks its newer text up by key (`js/i18n/Copy.js`) and
+reads the Journal from `/data/journal/<language>/`. The page is always in
+Hindi (`hi/patches.cjs`): `hi/copy/` holds the keyed copy and
+`hi/public/data/journal/hi/` the Journal (How to Play and the Codex),
+with English wherever either lacks something. `node hi/content.cjs` checks
+both (the audit runs it too); after translating, `node hi/content.cjs --record`
+records the English they were made from, so a later change upstream is
+reported as stale.
 
 ## Sign-up and the player's key
 

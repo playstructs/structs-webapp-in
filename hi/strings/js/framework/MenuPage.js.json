@@ -1,7 +1,8 @@
 {
   "'FLEET',": "'फ़्लीट',",
   "'GUILD',": "'गिल्ड',",
-  "'ACCOUNT',": "'अकाउंट',",
+  "'JOURNAL',": "'जर्नल',",
+  "'Settings'": "'सेटिंग्स'",
   "Member Roster": "मेंबर लिस्ट",
   "$keep": [
     "Structs"

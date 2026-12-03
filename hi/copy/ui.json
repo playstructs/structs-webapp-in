@@ -1,0 +1,33 @@
+{
+  "objectives.panel.title": "लक्ष्य",
+  "objectives.panel.dismiss": "बंद करें",
+  "objectives.category.performance-review": "परफ़ॉर्मेंस रिव्यू",
+  "objectives.cheatsheet.title": "परफ़ॉर्मेंस लक्ष्य",
+
+  "ticker.alpha-ore": "+{n} अल्फ़ा अयस्क",
+  "ticker.alpha-matter": "+{n} अल्फ़ा मैटर",
+  "ticker.deployed": "तैनात",
+  "ticker.objectives-updated": "लक्ष्य अपडेट हुए",
+  "ticker.unlocked-howto": "कैसे खेलें: {title}",
+  "ticker.unlocked-codex": "कोडेक्स: {title}",
+  "ticker.unlocked-feature": "अनलॉक: {name}",
+
+  "journal.title": "जर्नल",
+  "journal.codex": "कोडेक्स",
+  "journal.howto": "कैसे खेलें",
+  "journal.performance-review": "परफ़ॉर्मेंस रिव्यू",
+  "journal.unread": "बिना पढ़ी: {n}",
+  "journal.new": "[नई]",
+  "journal.entry": "एंट्री",
+  "journal.details": "विवरण",
+  "journal.data": "डेटा",
+  "journal.subtitle.planetary-struct": "ग्रह स्ट्रक्ट",
+  "journal.subtitle.fleet-struct": "फ़्लीट स्ट्रक्ट",
+  "journal.section.basics": "बुनियादी बातें",
+  "journal.section.combat-fundamentals": "युद्ध की बुनियाद",
+  "journal.section.raids": "धावे",
+  "journal.section.galactic-history": "गैलेक्टिक इतिहास",
+  "journal.section.science-technology": "विज्ञान और तकनीक",
+  "journal.section.structs-conglomerate": "Structs महासंघ",
+  "journal.section.struct-variants": "स्ट्रक्ट वेरिएंट"
+}

@@ -22,7 +22,7 @@ const PUBLIC_DIRS = [
 
 // Upstream's public/ is served by PHP: skip the front controller, Apache's
 // rules and anything a local upstream build left there (ours replace them).
-const SKIP = /^(index\.php|\.htaccess|data\/|js\/(index|test|sectorBlitz|vendors-)|js\/manifest\.json|js\/workers\/)|(^|\/)\.DS_Store$/;
+const SKIP = /^(index\.php|\.htaccess|data\/(?!journal\/)|js\/(index|test|sectorBlitz|vendors-)|js\/manifest\.json|js\/workers\/)|(^|\/)\.DS_Store$/;
 
 // The Hindi runtime runs first in every page's bundle.
 const HI_RUNTIME = path.join(__dirname, 'hi/runtime/index.js');
@@ -113,6 +113,8 @@ class HiSitePlugin {
 module.exports = (env, argv) => {
   const config = {
     guildId: GUILD.id,
+    // The guild's words for hi/copy/, as translate.cjs fills them in hi/strings/.
+    words: {guild: GUILD.name, tag: GUILD.tag, motto: GUILD.motto, badge: GUILD.badge},
     founded: GUILD.founded,
     lcd: process.env.HI_LCD_URL || DEFAULT_LCD,
     // Set, these override what the guild publishes.
