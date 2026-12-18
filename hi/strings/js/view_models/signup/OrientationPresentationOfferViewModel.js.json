@@ -1,0 +1,7 @@
+{
+  "'SN.Corporation'": "'{{guild}}'",
+  "src=\"/img/logo-snc.gif\"": "src=\"{{badge}}\"",
+  "alt=\"SNC logo\"": "alt=\"{{guild}} का लोगो\"",
+  ">WE KNOW BETTER.</h2>": ">{{motto}}</h2>",
+  "`The Employee Assimilation Committee has prepared an optional video presentation on the proud history of SN.CORP. Would you like to view it?`": "`कर्मचारी आत्मसातीकरण समिति ने {{guild}} के गौरवशाली इतिहास पर एक वैकल्पिक वीडियो प्रेज़ेंटेशन तैयार किया है। क्या आपको इसे देखना है?`"
+}

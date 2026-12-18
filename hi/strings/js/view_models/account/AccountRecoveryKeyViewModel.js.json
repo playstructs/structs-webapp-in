@@ -1,0 +1,8 @@
+{
+  "The key below belongs to this device, not to your account, and can only recover your account with this device's permissions.": "नीचे दी गई कुंजी इस डिवाइस की है, आपके अकाउंट की नहीं। इससे अकाउंट सिर्फ़ इसी डिवाइस की अनुमतियों के साथ वापस मिलेगा।",
+  "Your account's Recovery Key is still the 12 words created when you signed up.": "आपके अकाउंट की रिकवरी कुंजी अब भी वही 12 शब्द हैं, जो अकाउंट बनाते समय बने थे।",
+  "If you logged in here with your Recovery Key, that is the one to keep safe.": "अगर यहाँ रिकवरी कुंजी से लॉग इन किया गया था, तो सँभालकर वही कुंजी रखें।",
+  "'Recovery Key'": "'रिकवरी कुंजी'",
+  "<div>Write down your 12-word Recovery Key and keep it in a safe place. You will need this Key to recover your account if you log out or clear your browser cache.</div>": "<div>अपनी 12 शब्दों वाली रिकवरी कुंजी लिखकर सुरक्षित जगह रखें। लॉग आउट करने या ब्राउज़र कैश मिटाने पर अकाउंट इसी कुंजी से वापस मिलेगा।</div>",
+  ">Learn More About Recovery Keys</a>": ">रिकवरी कुंजी के बारे में जानें</a>"
+}

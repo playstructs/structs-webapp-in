@@ -1,0 +1,10 @@
+{
+  "'Skip Tutorial?'": "'प्रशिक्षण छोड़ें?'",
+  "<div>Structs is a weird game for weird people. The tutorial is strongly recommended for new players. Are you sure you want to skip?</div>": "<div>Structs अजीब लोगों के लिए बना एक अजीब खेल है। नए प्लेयर को प्रशिक्षण लेने की पुरज़ोर सलाह दी जाती है। पक्का छोड़ना है?</div>",
+  ">Play Tutorial</button>": ">प्रशिक्षण शुरू करें</button>",
+  ">Skip Tutorial</button>": ">प्रशिक्षण छोड़ें</button>",
+  "`Failure to complete the Combat Simulation will result in a citation on your permanent record.`": "`कृपया नोट करें: युद्ध सिमुलेशन पूरा न करने पर आपके स्थायी रिकॉर्ड में चेतावनी दर्ज की जाएगी।`",
+  "$keep": [
+    "Structs अजीब लोगों के लिए बना एक अजीब खेल है। नए प्लेयर को प्रशिक्षण लेने की पुरज़ोर सलाह दी जाती है। पक्का छोड़ना है?"
+  ]
+}

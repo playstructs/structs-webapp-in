@@ -157,6 +157,9 @@ is in `runtime/terms.json`; this page is for everything else and agrees with it.
 | Galactic Codex | गैलेक्टिक कोडेक्स |
 | Hoag (System) / Trydor | होग (तंत्र) / ट्राइडोर |
 | Play Structs | Structs खेलें |
+| Combat Structs | लड़ाकू स्ट्रक्ट |
+| Privacy Policy / Terms of Service | प्राइवेसी पॉलिसी / सेवा की शर्तें; footer links: प्राइवेसी / शर्तें |
+| Hardware (a Struct's body), installed | हार्डवेयर (m), इंस्टॉल |
 | N/A | — |
 
 Struct names (the same as `runtime/terms.json`): कमांड शिप, बैटलशिप, स्टारफ़ाइटर,
