@@ -1,12 +1,21 @@
 {
   "alt=\"Structs logo with animated progress bar\"": "alt=\"चलती प्रोग्रेस बार वाला Structs लोगो\"",
   "<h1>Loading Assets</h1>": "<h1>लोड हो रहा है…</h1>",
+  "{% block title %}Play Structs: Free Open Beta of the 5X Space Strategy Game{% endblock %}": "{% block title %}Structs खेलें: 5X स्पेस स्ट्रैटेजी गेम का फ़्री ओपन बीटा{% endblock %}",
+  "title: 'Play Structs: Free Open Beta',": "title: 'Structs खेलें: फ़्री ओपन बीटा',",
+  "description: 'Mine Alpha Matter, raid your rivals, and form guilds with friends. No publisher can shut it down. Free open beta.',": "description: 'अल्फ़ा मैटर का खनन करें, विरोधियों पर धावा बोलें और दोस्तों के साथ गिल्ड बनाएँ। कोई पब्लिशर इसे बंद नहीं कर सकता। फ़्री ओपन बीटा।',",
   "$keep": [
     "{% extends 'base.html.twig' %}",
     "{% block title %}Structs{% endblock %}",
     "{% block body %}",
     "{% endblock %}",
     "Structs",
-    "चलती प्रोग्रेस बार वाला Structs लोगो"
+    "चलती प्रोग्रेस बार वाला Structs लोगो",
+    "{% block title %}Structs खेलें: 5X स्पेस स्ट्रैटेजी गेम का फ़्री ओपन बीटा{% endblock %}",
+    "{% block meta %}",
+    "{{ include('_page_meta.html.twig', {",
+    "title: 'Structs खेलें: फ़्री ओपन बीटा',",
+    "description: 'अल्फ़ा मैटर का खनन करें, विरोधियों पर धावा बोलें और दोस्तों के साथ गिल्ड बनाएँ। कोई पब्लिशर इसे बंद नहीं कर सकता। फ़्री ओपन बीटा।',",
+    "}, with_context = false) }}"
   ]
 }

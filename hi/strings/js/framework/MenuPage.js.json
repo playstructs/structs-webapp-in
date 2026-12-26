@@ -5,6 +5,7 @@
   "'Settings'": "'सेटिंग्स'",
   "Member Roster": "मेंबर लिस्ट",
   "$keep": [
-    "Structs"
+    "Structs",
+    "Fleet"
   ]
 }

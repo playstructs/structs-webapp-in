@@ -1,9 +1,9 @@
 {
   "objectives.panel.title": "लक्ष्य",
+  "objectives.panel.empty": "अभी कोई लक्ष्य नहीं है।",
   "objectives.panel.dismiss": "बंद करें",
   "objectives.category.performance-review": "परफ़ॉर्मेंस रिव्यू",
   "objectives.cheatsheet.title": "परफ़ॉर्मेंस लक्ष्य",
-
   "ticker.alpha-ore": "+{n} अल्फ़ा अयस्क",
   "ticker.alpha-matter": "+{n} अल्फ़ा मैटर",
   "ticker.deployed": "तैनात",
@@ -11,7 +11,6 @@
   "ticker.unlocked-howto": "कैसे खेलें: {title}",
   "ticker.unlocked-codex": "कोडेक्स: {title}",
   "ticker.unlocked-feature": "अनलॉक: {name}",
-
   "journal.title": "जर्नल",
   "journal.codex": "कोडेक्स",
   "journal.howto": "कैसे खेलें",

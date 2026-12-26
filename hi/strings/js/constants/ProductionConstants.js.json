@@ -1,0 +1,19 @@
+{
+  "title: 'Extractor',": "title: 'एक्सट्रैक्टर',",
+  "action: 'Extract Ore',": "action: 'अयस्क निकालें',",
+  "idle: 'The Extractor was idle for too long. Progress was reset.',": "idle: 'एक्सट्रैक्टर बहुत देर तक बेकार पड़ा रहा। प्रगति रीसेट हो गई।',",
+  "noOre: 'No Ore left on this planet',": "noOre: 'इस ग्रह पर अयस्क नहीं बचा',",
+  "{name: 'Locate Ore', start: 'Start Scan', working: 'Scanning...', done: 'Ore Located'},": "{name: 'अयस्क खोजें', start: 'स्कैन शुरू करें', working: 'स्कैन जारी...', done: 'अयस्क मिल गया'},",
+  "{name: 'Mining Laser', start: 'Activate Laser', working: 'Cutting...', done: 'Path Cleared'},": "{name: 'खनन लेज़र', start: 'लेज़र चालू करें', working: 'कटाई जारी...', done: 'रास्ता साफ़'},",
+  "{name: 'Extract Ore', start: 'Extract', working: 'Extracting...', done: 'Ore Extracted'},": "{name: 'अयस्क निकालें', start: 'निकालें', working: 'निकासी जारी...', done: 'अयस्क निकल गया'},",
+  "title: 'Refinery',": "title: 'रिफ़ाइनरी',",
+  "action: 'Refine Ore',": "action: 'अयस्क रिफ़ाइन करें',",
+  "idle: 'The Refinery was idle for too long. Progress was reset.',": "idle: 'रिफ़ाइनरी बहुत देर तक बेकार पड़ी रही। प्रगति रीसेट हो गई।',",
+  "noOre: 'No Ore to refine',": "noOre: 'रिफ़ाइन करने के लिए अयस्क नहीं है',",
+  "{name: 'Prep Clean Room', start: 'Prepare', working: 'Prepping...', done: 'Clean Room Ready'},": "{name: 'क्लीन रूम तैयार करें', start: 'तैयार करें', working: 'तैयारी जारी...', done: 'क्लीन रूम तैयार'},",
+  "{name: 'Engage Containment Grid', start: 'Engage', working: 'Engaging...', done: 'Grid Engaged'},": "{name: 'कंटेनमेंट ग्रिड चालू करें', start: 'चालू करें', working: 'चालू हो रहा है...', done: 'ग्रिड चालू'},",
+  "{name: 'Load Ore', start: 'Load', working: 'Loading...', done: 'Ore Loaded'},": "{name: 'अयस्क लोड करें', start: 'लोड करें', working: 'लोड हो रहा है...', done: 'अयस्क लोड हो गया'},",
+  "{name: 'Mix Chemical Bath', start: 'Mix', working: 'Mixing...', done: 'Bath Mixed'},": "{name: 'केमिकल घोल मिलाएँ', start: 'मिलाएँ', working: 'मिलाया जा रहा है...', done: 'घोल तैयार'},",
+  "{name: 'Purify Ore', start: 'Purify', working: 'Purifying...', done: 'Ore Purified'},": "{name: 'अयस्क शुद्ध करें', start: 'शुद्ध करें', working: 'शुद्धि जारी...', done: 'अयस्क शुद्ध हो गया'},",
+  "{name: 'Stabilize Ore', start: 'Stabilize', working: 'Stabilizing...', done: 'Ore Stabilized'},": "{name: 'अयस्क स्थिर करें', start: 'स्थिर करें', working: 'स्थिर हो रहा है...', done: 'अयस्क स्थिर हो गया'},"
+}

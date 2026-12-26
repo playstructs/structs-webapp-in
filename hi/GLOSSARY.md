@@ -161,6 +161,25 @@ is in `runtime/terms.json`; this page is for everything else and agrees with it.
 | Privacy Policy / Terms of Service | प्राइवेसी पॉलिसी / सेवा की शर्तें; footer links: प्राइवेसी / शर्तें |
 | Hardware (a Struct's body), installed | हार्डवेयर (m), इंस्टॉल |
 | N/A | — |
+| Extract Ore / Extraction (process) | अयस्क निकालें / खनन (प्रक्रिया) |
+| Extraction Menu / Refinement Menu | खनन मेन्यू / शोधन मेन्यू |
+| Step, stage (of mining or refining) | स्टेप (m) |
+| Locate Ore | अयस्क खोजें |
+| Mining Laser | खनन लेज़र (m) |
+| Clean Room | क्लीन रूम (m) |
+| Containment Grid | कंटेनमेंट ग्रिड (m) |
+| Chemical Bath | केमिकल घोल (m) |
+| Load / Purify / Stabilize Ore | अयस्क लोड करें / शुद्ध करें / स्थिर करें; stabilization: स्थिरीकरण |
+| Equipment | उपकरण (m) |
+| Daily Reset | डेली रीसेट (m) |
+| Idle (a Struct left unused) | बेकार पड़ा/पड़ी |
+| On hold | रुका हुआ |
+| Check back / Return tomorrow | कल फिर आएँ |
+| Employee Record | कर्मचारी रिकॉर्ड (m) |
+| Attendance Violation | हाज़िरी उल्लंघन (m) |
+| Vacation Time | छुट्टी (f) |
+| Employee Monitoring Committee | कर्मचारी निगरानी समिति (f) |
+| Free Open Beta | फ़्री ओपन बीटा |
 
 Struct names (the same as `runtime/terms.json`): कमांड शिप, बैटलशिप, स्टारफ़ाइटर,
 फ़्रिगेट, परस्यूट फ़ाइटर, स्टेल्थ बॉम्बर, हाई-ऑल्टीट्यूड इंटरसेप्टर, मोबाइल तोपखाना,

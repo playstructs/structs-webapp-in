@@ -1,0 +1,10 @@
+{
+  "<span class=\"sui-text-label\">Time remaining: ${": "<span class=\"sui-text-label\">बाकी समय: ${",
+  "data-sui-tooltip=\"${tip} Daily Reset (${ProductionOffcanvas.formatResetHour(production)}).\"": "data-sui-tooltip=\"डेली रीसेट (${ProductionOffcanvas.formatResetHour(production)}) ${tip}।\"",
+  "'Equipment on Cooldown'": "'उपकरण कूलडाउन में'",
+  "'Struct will become available after'": "'के बाद स्ट्रक्ट फिर उपलब्ध होगा'",
+  "'On hold: under raid'": "'रुका हुआ: धावा जारी'",
+  "'On hold: no Ore'": "'रुका हुआ: अयस्क नहीं'",
+  "'Step must be completed before'": "'से पहले यह स्टेप पूरा करना ज़रूरी है'",
+  "`This ${this.menu.title} cannot be used`": "`इस ${this.menu.title} का इस्तेमाल अभी नहीं हो सकता`"
+}
